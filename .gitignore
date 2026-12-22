@@ -1,0 +1,31 @@
+# Go
+server/bin/
+server/notifyme-server
+*.test
+*.out
+coverage.out
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+cli/build/
+cli/dist/
+cli/*.egg-info/
+cli/src/*.egg-info/
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+notifyme.conf
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
